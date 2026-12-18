@@ -1,0 +1,5 @@
+RewriteEngine On
+
+# توجيه مسارات API غير الموجودة كملفات إلى نقطة الدخول الموحدة.
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^api(?:/.*)?$ index.php [QSA,L]

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>لوحة الإدارة (معاينة) — أثر</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/css/style.css?v=20261020-2">
+</head>
+<body class="admin-shell">
+
+<div class="admin-topbar">
+  <div class="container-athar" style="display:flex; align-items:center; justify-content:space-between;">
+    <div class="brand"><span class="mark"></span> لوحة إدارة أثر</div>
+    <div style="display:flex; align-items:center; gap:14px;">
+      <span style="font-size:14px; color:var(--color-text-soft);">مرحباً، المشرف</span>
+      <a href="admin-login.html" class="btn-athar btn-outline btn-sm">تسجيل الخروج</a>
+    </div>
+  </div>
+</div>
+
+<div class="container-athar" style="padding:36px 28px;">
+  <p style="background:#FFF4DE; color:#9A6A00; padding:12px 18px; border-radius:12px; font-size:13.5px; margin-bottom:24px;">
+    هذه معاينة ثابتة للعرض التوضيحي فقط. في النسخة الحقيقية تُقرأ هذه الجداول من قاعدة البيانات عبر backend/views/admin/dashboard.php.
+  </p>
+
+  <div style="display:flex; gap:16px; flex-wrap:wrap; align-items:center; margin-bottom:24px;">
+    <input type="text" class="form-control" placeholder="بحث بالاسم أو البرنامج..." style="max-width:280px; border:1px solid var(--color-border); border-radius:12px; padding:10px 14px;">
+    <select class="form-select" style="max-width:180px; border:1px solid var(--color-border); border-radius:12px; padding:10px 14px;">
+      <option>كل الحالات</option>
+      <option>قيد الانتظار</option>
+      <option>مقبول</option>
+      <option>مرفوض</option>
+    </select>
+  </div>
+
+  <table class="admin-table">
+    <thead>
+      <tr><th>الاسم</th><th>البرنامج</th><th>الدفعة</th><th>التاريخ</th><th>الحالة</th><th>إجراءات</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>محمد العتيبي</td><td>مدرسة الأرقم</td><td>الدفعة 14</td><td>2026/08/02</td>
+        <td><span class="status-pill status-pending">قيد الانتظار</span></td>
+        <td style="display:flex; gap:8px;"><button class="btn-athar btn-sm btn-outline">قبول</button><button class="btn-athar btn-sm btn-outline">رفض</button><button class="btn-athar btn-sm btn-outline">حذف</button></td>
+      </tr>
+      <tr>
+        <td>مشارك مجهول</td><td>برد اليقين</td><td>الدفعة 9</td><td>2026/07/29</td>
+        <td><span class="status-pill status-approved">مقبول</span></td>
+        <td style="display:flex; gap:8px;"><button class="btn-athar btn-sm btn-outline">قبول</button><button class="btn-athar btn-sm btn-outline">رفض</button><button class="btn-athar btn-sm btn-outline">حذف</button></td>
+      </tr>
+      <tr>
+        <td>سارة الحربي</td><td>مدرسة خديجة</td><td>الدفعة 6</td><td>2026/07/21</td>
+        <td><span class="status-pill status-rejected">مرفوض</span></td>
+        <td style="display:flex; gap:8px;"><button class="btn-athar btn-sm btn-outline">قبول</button><button class="btn-athar btn-sm btn-outline">رفض</button><button class="btn-athar btn-sm btn-outline">حذف</button></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+</body>
+</html>

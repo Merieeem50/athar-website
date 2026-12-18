@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>شارك أثرك — أثر</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css?v=20261023-3">
+</head>
+<body class="share-page">
+
+<header class="site-header">
+  <div class="container-athar inner">
+    <a href="index.html" class="brand">
+      <img src="assets/images/logo_athar.png?v=20261023-3" alt="شعار أثر" class="brand-logo">
+    </a>
+    <nav class="nav-main">
+      <a href="index.html">الرئيسية</a>
+      <a href="programs.html">البرامج</a>
+      <a href="share.html" class="active">شارك أثرك</a>
+    </nav>
+    <div class="header-actions">
+      <button class="nav-toggle" aria-label="القائمة">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0F5132" stroke-width="2"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container-athar">
+    <div class="share-hero reveal">
+      <h1>لكل تجربة <span>أثر</span></h1>
+      <p><br></p>
+      <p>حدّثنا عن تجربتك مع البرنامج، وما أبرز ما خرجت به منه، وما الذي تغيّر لديك بعد هذه التجربة؟</p>
+    </div>
+
+    <div class="share-layout reveal">
+      <aside class="share-aside" aria-label="إرشادات المشاركة">
+        <div class="share-aside-pattern"></div>
+        <blockquote>«حدّثنا عن رحلتك، وما أحدثه العلم والإيمـان فيك؛ قد تكون كلماتك هداية لغيرك..»</blockquote>
+        <div class="share-steps" aria-label="خطوات المشاركة">
+          <div class="share-step active"><span>1</span><p><strong>شارك تجربتك</strong><small>اكتب بصوتك وبحرية</small></p></div>
+          <div class="share-step"><span>2</span><p><strong>راجع مشاركتك</strong><small>تأكد من تفاصيل الأثر</small></p></div>
+          <div class="share-step"><span>3</span><p><strong>أرسل وانتظر النشر</strong><small>تُراجع قبل ظهورها للناس</small></p></div>
+        </div>
+      </aside>
+
+      <div class="share-shell">
+        <div class="share-form-head">
+          <div>
+            <h2>اكتب أثرك</h2>
+          </div>
+          <span class="form-step">الخطوة ١ من ٢</span>
+        </div>
+
+        <form class="form-athar" id="shareForm">
+          <div class="field-grid">
+            <div class="field">
+              <label for="fullName">الاسم <span style="color:var(--color-text-soft); font-weight:500;">(اختياري)</span></label>
+              <input type="text" class="form-control" id="fullName" placeholder="اكتب اسمك، أو شارك دون اسم">
+            </div>
+
+
+          <div class="field">
+            <label for="programSelect">البرنامج <span class="required-mark" aria-hidden="true">*</span></label>
+            <select class="form-select" id="programSelect" required>
+              <option value="" selected disabled>اختر البرنامج الذي شاركت فيه</option>
+            </select>
+          </div>
+
+        <div class="field conditional-field" id="activityField">
+          <label for="activityName">اسم النشاط <span class="required-mark" aria-hidden="true" hidden>*</span></label>
+          <input type="text" class="form-control" id="activityName" placeholder="مثال: المسابقة الكبرى">
+        </div>
+
+        <div class="field conditional-field" id="materialField">
+          <label for="materialName">اسم المادة <span class="required-mark" aria-hidden="true" hidden>*</span></label>
+          <input type="text" class="form-control" id="materialName" placeholder="اسم المادة أو الدرس">
+        </div>
+
+        <div class="field conditional-field" id="trackField">
+          <label for="trackSelect">المسار <span class="required-mark" aria-hidden="true" hidden>*</span></label>
+          <select class="form-select" id="trackSelect">
+            <option value="" selected disabled>اختر المسار</option>
+            <option>مسار إشـراق </option>
+            <option>مسار بـذور</option>
+            <option>مسار جـذور</option>
+            <option>مسار غـراس</option>
+            <option>مسار سنابـل</option>
+            <option>مسار إثمـار</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="batch">الدفعة <span class="required-mark" aria-hidden="true">*</span></label>
+          <div class="batch-input-wrap">
+            
+            <input type="number" class="form-control" id="batch" min="1" max="9" step="1" inputmode="numeric" placeholder="1 - 9" required aria-label="رقم الدفعة من 1 إلى 9">
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="traceBody">اكتب أثرك <span class="required-mark" aria-hidden="true">*</span></label>
+          <textarea class="form-control" id="traceBody" placeholder="شاركنا تجربتك بالتفصيل..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn-athar btn-primary" style="width:100%;">تسليم الأثر</button>
+      </form>
+
+      <section class="share-review" id="shareReview" aria-labelledby="reviewTitle" hidden>
+        <h2 id="reviewTitle">مراجعة الأثر قبل الإرسال</h2>
+        <dl class="review-list" id="reviewList"></dl>
+        <div class="review-actions">
+          <button type="button" class="btn-athar btn-primary" id="confirmShare">تأكيد الإرسال</button>
+          <button type="button" class="btn-athar btn-outline" id="backToEdit">العودة للتعديل</button>
+        </div>
+      </section>
+
+      <div class="success-box" id="successBox" hidden>
+        <div class="icon">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0F5132" stroke-width="2.4"><path d="M5 13l4 4L19 7"/></svg>
+        </div>
+        <h3 style="font-size:20px;">تم إرسال مشاركتك بنجاح</h3>
+        <p style="color:var(--color-text-soft); margin-top:10px;">وهي الآن في انتظار مراجعة الإدارة، وستظهر في صفحة البرنامج بعد اعتمادها.</p>
+        <a href="programs.html" class="btn-athar btn-outline" style="margin-top:20px;">العودة إلى البرامج</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container-athar">
+    <div class="footer-grid">
+      <div>
+  <a href="index.html" class="brand footer-brand" style="margin-bottom:14px;">
+    <img src="assets/images/footer_logo.png?v=20261023-3" alt="شعار أثر" class="brand-logo">
+  </a>
+  <p style="font-size:14.5px; color:rgba(255,255,255,.65); max-width:280px;">منصة تجمع البرامج العلمية والتربوية، وتروي آثارها في حياة المشاركين.</p>
+</div>
+      <div>
+        <h5>روابط</h5>
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="programs.html">البرامج</a></li>
+          <li><a href="share.html">شارك أثرك</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>البرامج</h5>
+        <ul>
+          <li><a href="program.html?p=مدرسة%20الأرقم">مدرسة الأرقم</a></li>
+          <li><a href="program.html?p=عالم">عالم</a></li>
+          <li><a href="program.html?p=برد%20اليقين">برد اليقين</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>تواصل</h5>
+        <ul>
+          <li><a href="mailto:athr781@gmail.com " target="_blank">البريد الإلكتروني</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 أثر. جميع الحقوق محفوظة.</span>
+      <span>عِلمٌـــ يُثمر وأثـــــرٌ يمتد</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/programs-data.js?v=20261023-2"></script>
+<script src="assets/js/api.js"></script>
+<script>
+  var select = document.getElementById('programSelect');
+  var fallbackPrograms = ATHAR_PROGRAMS.slice();
+  function fillProgramOptions(programs) {
+    select.innerHTML = '<option value="" selected disabled>اختر البرنامج</option>';
+    programs.forEach(function (p) {
+      var opt = document.createElement('option');
+      opt.value = p.name;
+      opt.textContent = p.name;
+      opt.dataset.requiresActivityName = p.requires_activity_name ? '1' : '0';
+      opt.dataset.requiresMaterialName = p.requires_material_name ? '1' : '0';
+      opt.dataset.requiresTrack = p.requires_track ? '1' : '0';
+      select.appendChild(opt);
+    });
+  }
+  fillProgramOptions(fallbackPrograms);
+  if (window.atharLoadPrograms) {
+    window.atharLoadPrograms().then(fillProgramOptions);
+  }
+</script>
+<script src="assets/js/main.js?v=20261023-3"></script>
+</body>
+</html>
